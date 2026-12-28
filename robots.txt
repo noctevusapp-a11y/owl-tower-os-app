@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://owl-tower-opus.lovable.app/sitemap.xml
+Sitemap: https://noctevusapp-a11y.github.io/owl-tower-os-app/sitemap.xml

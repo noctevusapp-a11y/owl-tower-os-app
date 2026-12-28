@@ -6,8 +6,8 @@ Owl Tower Construction OS is a private, invite-only workspace for Owl Tower staf
 
 ## Pages
 
-- [Home](/): Overview and entry point to Owl Tower Construction OS.
-- [Sign in](/auth): Account sign-in and invitation acceptance for staff, field crews and subcontractors.
+- [Home](https://noctevusapp-a11y.github.io/owl-tower-os-app/): Overview and entry point to Owl Tower Construction OS.
+- [Sign in](https://noctevusapp-a11y.github.io/owl-tower-os-app/auth): Account sign-in and invitation acceptance for staff, field crews and subcontractors.
 
 ## Optional
 
