@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Install OWL TOWER OS</title>
+<meta name="description" content="Download and install the OWL TOWER OS app on your Android phone or iPhone." />
+<meta name="theme-color" content="#080A0D" />
+<meta name="robots" content="noindex" />
+<link rel="icon" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<!-- iPhone: "Add to Home Screen" from this page must install the app itself, not this page. -->
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Owl Tower" />
+<link rel="manifest" href="manifest.webmanifest" id="app-manifest" />
+<script>
+  // Android installs the APK, so keep Chrome from offering the web app here.
+  if (/Android/i.test(navigator.userAgent)) document.getElementById("app-manifest").remove();
+</script>
+<style>
+  :root {
+    --bg: #080A0D; --card: #12161c; --line: #262c36; --text: #eef0f3; --muted: #9aa3b0;
+    --gold: #c9a24b; --gold-ink: #1a1405; --ok: #6fcf97;
+  }
+  :root[data-theme="light"] { --bg:#f6f4ee; --card:#fff; --line:#ddd6c5; --text:#15171a; --muted:#5b6370; --gold:#a8812a; --gold-ink:#fff; }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg:#f6f4ee; --card:#fff; --line:#ddd6c5; --text:#15171a; --muted:#5b6370; --gold:#a8812a; --gold-ink:#fff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: env(safe-area-inset-top) 16px calc(24px + env(safe-area-inset-bottom)); }
+  main { max-width: 560px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 0 8px; }
+  header img { width: 84px; height: 84px; border-radius: 20px; border: 1px solid var(--line); }
+  h1 { font-size: 1.45rem; margin: 14px 0 4px; letter-spacing: .04em; }
+  .sub { color: var(--muted); margin: 0; font-size: .95rem; }
+  .lang { display: flex; gap: 8px; justify-content: center; margin: 14px 0 6px; }
+  .lang button { background: none; border: 1px solid var(--line); color: var(--muted); padding: 6px 12px; border-radius: 999px; font: inherit; font-size: .85rem; cursor: pointer; }
+  .lang button[aria-pressed="true"] { color: var(--gold-ink); background: var(--gold); border-color: var(--gold); }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin-top: 16px; }
+  section.here { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold) inset; }
+  h2 { font-size: 1.1rem; margin: 0 0 4px; }
+  .tag { display: none; font-size: .75rem; color: var(--gold); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 4px; }
+  section.here .tag { display: block; }
+  ol { padding-left: 1.2rem; margin: 12px 0 0; }
+  li { margin: 6px 0; }
+  .btn { display: block; text-align: center; text-decoration: none; background: var(--gold); color: var(--gold-ink); font-weight: 700; padding: 14px 16px; border-radius: 12px; margin-top: 14px; min-height: 48px; }
+  .btn:focus-visible, .lang button:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 10px 0 0; word-break: break-all; }
+  .note { color: var(--muted); font-size: .88rem; margin: 12px 0 0; }
+  footer { color: var(--muted); font-size: .8rem; text-align: center; margin-top: 22px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon-192.png" alt="OWL TOWER OS icon" width="84" height="84" />
+    <h1>OWL TOWER OS</h1>
+    <p class="sub" data-i="sub">Owl Tower Construction Group — field &amp; office app</p>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="ru" aria-pressed="false">Русский</button>
+    </div>
+  </header>
+
+  <section id="android">
+    <div class="tag" data-i="here">This is your phone</div>
+    <h2>Android</h2>
+    <a class="btn" id="apk" href="https://github.com/noctevusapp-a11y/owl-tower-os-app/releases/latest/download/OwlTowerOS-android.apk" data-i="dl">Download the app (APK)</a>
+    <p class="meta">Version 1.1.2 · SHA-256 <span id="sha">329dcbdfd393b259fed21c0cdc374e51aa9c45bf6d03d6b200c43ae1704db8b5</span></p>
+    <ol>
+      <li data-i="a1">Tap <b>Download</b>. If Chrome warns that this type of file can be harmful, choose <b>Download anyway</b>.</li>
+      <li data-i="a2">Open the downloaded file. When asked, allow your browser to <b>install unknown apps</b> (one time).</li>
+      <li data-i="a3">Tap <b>Install</b>, then <b>Open</b> and sign in with the email your administrator invited.</li>
+    </ol>
+    <p class="note" data-i="a4">If version 1.0 is already on the phone: open it online, wait until all photos have uploaded, then uninstall it first. Versions 1.1.0 and 1.1.1 update without uninstalling.</p>
+  </section>
+
+  <section id="iphone">
+    <div class="tag" data-i="here">This is your phone</div>
+    <h2>iPhone</h2>
+    <ol>
+      <li data-i="i1">Open this page in <b>Safari</b> (it must be Safari, not Chrome).</li>
+      <li data-i="i2">Tap <b>Share</b> (square with an arrow). If you do not see it, tap the menu button next to the web address first, then <b>Share</b>.</li>
+      <li data-i="i3">Scroll down (or tap <b>View More</b>), tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+      <li data-i="i4">Open <b>Owl Tower</b> from the home screen and sign in. Photos, files and voice notes ask for permission the first time.</li>
+    </ol>
+    <a class="btn" href="./" data-i="open">Open the web app</a>
+  </section>
+
+  <section id="desktop">
+    <h2 data-i="dt">Computer</h2>
+    <p class="note" style="margin-top:6px" data-i="dtp">Just open the web app in your browser. No install needed.</p>
+    <a class="btn" href="./" data-i="open">Open the web app</a>
+  </section>
+
+  <footer>Owl Tower Construction Group, Inc. · CSLB #1108551</footer>
+</main>
+
+<script>
+(function () {
+  var T = {
+    ru: {
+      sub: "Owl Tower Construction Group — приложение для поля и офиса",
+      here: "Это ваш телефон", dl: "Скачать приложение (APK)",
+      a1: "Нажмите <b>Скачать</b>. Если Chrome предупредит, что файл может быть опасным, выберите <b>Всё равно скачать</b>.",
+      a2: "Откройте скачанный файл. Когда спросит, разрешите браузеру <b>устанавливать неизвестные приложения</b> (один раз).",
+      a3: "Нажмите <b>Установить</b>, затем <b>Открыть</b> и войдите с почтой, на которую администратор прислал приглашение.",
+      a4: "Если на телефоне уже стоит версия 1.0: откройте её с интернетом, дождитесь загрузки всех фото и только потом удалите. Версии 1.1.0 и 1.1.1 обновляются без удаления.",
+      i1: "Откройте эту страницу в <b>Safari</b> (именно в Safari, не в Chrome).",
+      i2: "Нажмите <b>Поделиться</b> (квадрат со стрелкой). Если кнопки не видно, сначала нажмите кнопку меню рядом с адресом сайта, затем <b>Поделиться</b>.",
+      i3: "Прокрутите вниз (или разверните список стрелкой), нажмите <b>На экран «Домой»</b>, затем <b>Добавить</b>.",
+      i4: "Откройте <b>Owl Tower</b> с домашнего экрана и войдите. Фото, файлы и голосовые заметки при первом использовании запросят разрешение.",
+      open: "Открыть веб-версию", dt: "Компьютер", dtp: "Просто откройте веб-версию в браузере. Установка не нужна."
+    }
+  };
+  var nodes = document.querySelectorAll("[data-i]");
+  var en = {};
+  nodes.forEach(function (n) { en[n.getAttribute("data-i") + "|" + Array.prototype.indexOf.call(nodes, n)] = n.innerHTML; });
+  function setLang(l) {
+    nodes.forEach(function (n, idx) {
+      var k = n.getAttribute("data-i");
+      n.innerHTML = l === "ru" && T.ru[k] ? T.ru[k] : en[k + "|" + idx];
+    });
+    document.documentElement.lang = l;
+    document.querySelectorAll(".lang button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === l)); });
+    try { localStorage.setItem("owl-install-lang", l); } catch (e) {}
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.lang); }); });
+  var saved = null; try { saved = localStorage.getItem("owl-install-lang"); } catch (e) {}
+  var lang = saved || ((navigator.language || "").toLowerCase().indexOf("ru") === 0 ? "ru" : "en");
+  if (lang === "ru") setLang("ru");
+
+  var ua = navigator.userAgent || "";
+  var isAndroid = /Android/i.test(ua);
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var order = document.querySelector("main");
+  var a = document.getElementById("android"), i = document.getElementById("iphone"), d = document.getElementById("desktop");
+  if (isAndroid) { a.classList.add("here"); d.hidden = true; }
+  else if (isIOS) { i.classList.add("here"); order.insertBefore(i, a); d.hidden = true; }
+})();
+</script>
+</body>
+</html>
